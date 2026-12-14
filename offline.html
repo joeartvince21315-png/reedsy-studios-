@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offline | Reedsy Studio</title>
+  <meta name="theme-color" content="#1a1a1a">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #ffffff;
+      color: #1a1a1a;
+      text-align: center;
+      padding: 2rem;
+      box-sizing: border-box;
+    }
+    main { max-width: 26rem; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    p { font-family: sans-serif; line-height: 1.6; color: #555; }
+    button {
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.8rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 999px;
+      background: #1a1a1a;
+      color: #fff;
+      cursor: pointer;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #121212; color: #f2f2f2; }
+      p { color: #aaa; }
+      button { background: #f2f2f2; color: #121212; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>You're offline</h1>
+    <p>Reedsy Studio needs an internet connection to load your manuscript. Please check your connection, then try again.</p>
+    <button onclick="location.reload()">Try again</button>
+  </main>
+</body>
+</html>
