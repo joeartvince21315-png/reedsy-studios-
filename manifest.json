@@ -1,0 +1,59 @@
+{
+  "id": "./",
+  "name": "Reedsy Studio",
+  "short_name": "Reedsy",
+  "description": "A focused, distraction-free space to draft, format, and polish your book. Unofficial shortcut to Reedsy Studio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#ffffff",
+  "theme_color": "#1a1a1a",
+  "categories": ["productivity", "books", "education"],
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "handle_links": "preferred",
+  "launch_handler": {
+    "client_mode": "auto"
+  },
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Studio",
+      "short_name": "Studio",
+      "description": "Jump straight into your Reedsy Studio workspace.",
+      "url": "./",
+      "icons": [
+        { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+      ]
+    },
+    {
+      "name": "Continue Writing",
+      "short_name": "Write",
+      "description": "Pick up your most recent draft where you left off.",
+      "url": "./?shortcut=write",
+      "icons": [
+        { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+      ]
+    }
+  ]
+}
